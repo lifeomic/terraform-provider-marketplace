@@ -1,6 +1,6 @@
 module github.com/lifeomic/terraform-provider-marketplace
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/Khan/genqlient v0.5.0
@@ -59,7 +59,7 @@ require (
 	github.com/zclconf/go-cty v1.10.0 // indirect
 	golang.org/x/net v0.23.0 // indirect
 	golang.org/x/sys v0.18.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/genproto v0.0.0-20230410155749-daa745c078e1 // indirect
 	google.golang.org/grpc v1.56.3 // indirect
